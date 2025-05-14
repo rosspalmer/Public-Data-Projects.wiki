@@ -57,6 +57,14 @@ Values should be displayed as individual points while rolling averages will be s
 
 TODO
 
-### Event Count Trends
+### Storm Trends
 
-TODO
+TODO 
+
+### Sky Trends
+
+This section should display information related to sky cover events and
+excluding data on resultant reciprocation or storms.
+
+* Cloudiness percentages
+* Fog / Sleet / Dust day counts
