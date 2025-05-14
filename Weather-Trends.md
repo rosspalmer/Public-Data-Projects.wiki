@@ -36,3 +36,22 @@ and the selection should be used to filter for the season specific sections belo
 Long term it would also be nice to have some indication of the magnitude of the trend 
 (ex. green vs red) on each selector option as well, the backend could provide some numeric
 value(s) to represent the magnitude.
+
+### Temperature Trends
+
+Display temperature averages, mins and maxs over past 100+ years with rolling averages 
+to demonstrate overall trends.
+ 
+Values should be displayed as individual points while rolling averages will be solid lines.
+
+Example (New York Summer):
+
+![New York August](https://github.com/rosspalmer/Public-Data-Projects/examples/new-york-august.png)
+
+### Precipitation Trends
+
+TODO
+
+### Event Count Trends
+
+TODO
