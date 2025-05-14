@@ -44,9 +44,9 @@ to demonstrate overall trends.
  
 Values should be displayed as individual points while rolling averages will be solid lines.
 
-Example (New York Summer):
+**Example (New York Summer):**
 
-![New York August](https://github.com/rosspalmer/Public-Data-Projects/examples/new-york-august.png)
+![New York August](https://github.com/rosspalmer/Public-Data-Projects/blob/20bbc539f59cf49017a01ec6a8110a0fed228cbc/examples/new-york-august.png)
 
 ### Precipitation Trends
 
